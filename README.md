@@ -24,6 +24,10 @@
 
 画面由 Canvas 2D 绘制，点击音效由 Web Audio 即时合成。无需联网、安装依赖或配置 API 密钥。原画使用 OpenAI 图像生成工具制作，提示词收录在各自工程里。更多操作见 [Claude 使用说明](Claude/README.md) 和 [Astra 使用说明](Astra/README.md)。
 
+## 角色设定
+
+**Claude 娘** 的角色设定有 [Claude](https://github.com/claude) 参与构思。她带着手账和橘子汽水来湖边写信，写完才发现，信封里装的是下面这份协议。
+
 ## 许可证
 
 有 Claude 娘，协议选了 **MIT + NO CLAUDE**。
