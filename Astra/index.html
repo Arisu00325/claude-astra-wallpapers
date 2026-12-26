@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light">
+<title>Astra · 枕星入梦</title>
+<link rel="stylesheet" href="assets/theme.css">
+</head>
+<body>
+<canvas id="scene" aria-label="Astra 小白龙抱着星星睡在云上。摸摸她的头，点按星星或字母键帽。"></canvas>
+<button class="handle" id="handle" aria-controls="panel" aria-expanded="false" title="壁纸调节 (H)">
+  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"><path d="M3 7h4m5 0h9M3 17h10m5 0h3"/><circle cx="9.5" cy="7" r="2.5"/><circle cx="15.5" cy="17" r="2.5"/></svg>
+  壁纸调节
+</button>
+<aside id="panel" hidden aria-label="壁纸调节">
+  <header><svg width="34" height="34" viewBox="0 0 36 36" fill="#ffde8d" stroke="#70598c" stroke-width="1.8" stroke-linejoin="round"><path d="M21 3C3 2-2 25 14 32Q27 36 33 21C21 30 10 12 21 3Z"/><path d="M28 3Q28 10 35 10Q28 10 28 17Q28 10 21 10Q28 10 28 3" fill="#f5edf9"/></svg>
+    <h1>Astra <span>枕星入梦</span></h1>
+    <button id="close" title="收起 (Esc)" aria-label="收起调节面板">×</button></header>
+  <section class="choices" id="sky" aria-label="天空配色"></section>
+  <section id="audio" aria-label="互动音效设置"></section>
+  <div id="sliders"></div>
+  <div id="switches"></div>
+  <section class="choices fps" id="fps" aria-label="帧率"></section>
+  <footer><span>摸摸龙角，点点星星<br>试试依次按下 A S T R A</span><button id="reset">恢复默认</button></footer>
+</aside>
+<script src="assets/sound.js"></script>
+<script src="assets/scene.js"></script>
+<script src="assets/app.js"></script>
+</body>
+</html>

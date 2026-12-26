@@ -1,0 +1,190 @@
+{
+  "contentrating": "Everyone",
+  "title": "Claude · 橘子汽水与来信",
+  "description": "湖边的野餐时间，Claude 娘正坐在书堆上写信。摸摸她的头，点雏菊、手账、汽水、飞信和花篮，或依次点亮六块字母饼干。\n湖景默认跟随电脑本地时间，也可固定为蜜橘、晴空或暮色。鼠标移到右上角可预览一天中的湖景。\n互动音效默认关闭，可在壁纸调节面板或侧栏中开启和调节音量。",
+  "file": "index.html",
+  "preview": "preview.jpg",
+  "type": "web",
+  "version": 4,
+  "visibility": "private",
+  "tags": [
+    "Anime",
+    "Relaxing",
+    "Cartoon"
+  ],
+  "general": {
+    "supportsaudioprocessing": false,
+    "properties": {
+      "schemecolor": {
+        "order": 0,
+        "text": "ui_browse_properties_scheme_color",
+        "type": "color",
+        "value": "0.965 0.659 0.396"
+      },
+      "sky": {
+        "order": 1,
+        "text": "湖畔时光",
+        "type": "combo",
+        "value": "3",
+        "options": [
+          {
+            "label": "随时间",
+            "value": "3"
+          },
+          {
+            "label": "蜜橘",
+            "value": "0"
+          },
+          {
+            "label": "晴空",
+            "value": "1"
+          },
+          {
+            "label": "暮色",
+            "value": "2"
+          }
+        ]
+      },
+      "scale": {
+        "order": 2,
+        "text": "主体大小",
+        "type": "slider",
+        "editable": true,
+        "value": 100,
+        "min": 60,
+        "max": 110,
+        "step": 1
+      },
+      "offset": {
+        "order": 3,
+        "text": "水平位置",
+        "type": "slider",
+        "editable": true,
+        "value": 0,
+        "min": -100,
+        "max": 100,
+        "step": 1
+      },
+      "parallax": {
+        "order": 4,
+        "text": "鼠标视差",
+        "type": "slider",
+        "editable": true,
+        "value": 100,
+        "min": 0,
+        "max": 180,
+        "step": 5
+      },
+      "motion": {
+        "order": 5,
+        "text": "动作幅度",
+        "type": "slider",
+        "editable": true,
+        "value": 100,
+        "min": 0,
+        "max": 150,
+        "step": 5
+      },
+      "clouds": {
+        "order": 6,
+        "text": "流云浓度",
+        "type": "slider",
+        "editable": true,
+        "value": 100,
+        "min": 0,
+        "max": 150,
+        "step": 5
+      },
+      "petals": {
+        "order": 7,
+        "text": "飘落花瓣",
+        "type": "slider",
+        "editable": true,
+        "value": 100,
+        "min": 0,
+        "max": 200,
+        "step": 5
+      },
+      "glow": {
+        "order": 8,
+        "text": "湖面波光",
+        "type": "slider",
+        "editable": true,
+        "value": 100,
+        "min": 0,
+        "max": 150,
+        "step": 5
+      },
+      "trail": {
+        "order": 9,
+        "text": "花瓣拖尾",
+        "type": "slider",
+        "editable": true,
+        "value": 65,
+        "min": 0,
+        "max": 160,
+        "step": 5
+      },
+      "blink": {
+        "order": 10,
+        "text": "眨眼与小动作",
+        "value": true,
+        "type": "bool"
+      },
+      "keys": {
+        "order": 11,
+        "text": "CLAUDE 字母饼干",
+        "value": true,
+        "type": "bool"
+      },
+      "interact": {
+        "order": 12,
+        "text": "轻触互动",
+        "value": true,
+        "type": "bool"
+      },
+      "sound": {
+        "order": 13,
+        "text": "互动音效",
+        "type": "bool",
+        "value": false
+      },
+      "soundvolume": {
+        "order": 14,
+        "text": "音效音量 (%)",
+        "type": "slider",
+        "editable": true,
+        "value": 45,
+        "min": 0,
+        "max": 100,
+        "step": 1
+      },
+      "fps": {
+        "order": 15,
+        "text": "帧率上限",
+        "type": "combo",
+        "value": "60",
+        "options": [
+          {
+            "label": "跟随屏幕",
+            "value": "0"
+          },
+          {
+            "label": "60 帧",
+            "value": "60"
+          },
+          {
+            "label": "30 帧",
+            "value": "30"
+          }
+        ]
+      },
+      "showpanel": {
+        "order": 16,
+        "text": "展开调节面板",
+        "value": false,
+        "type": "bool"
+      }
+    }
+  }
+}

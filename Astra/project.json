@@ -1,0 +1,186 @@
+{
+  "contentrating": "Everyone",
+  "title": "Astra · 枕星入梦",
+  "description": "小白龙抱着一颗睡着的星星，在云朵上做梦。\n摸摸龙角，点点小星星，或依次点亮五颗字母键帽。\n支持带鱼屏、多种配色、视差和帧率调节。鼠标移至右上角可唤出设置。\n互动音效默认关闭，可在壁纸调节面板或侧栏中开启和调节音量。",
+  "file": "index.html",
+  "preview": "preview.jpg",
+  "type": "web",
+  "version": 4,
+  "visibility": "private",
+  "tags": [
+    "Anime",
+    "Relaxing",
+    "Cartoon"
+  ],
+  "general": {
+    "supportsaudioprocessing": false,
+    "properties": {
+      "schemecolor": {
+        "order": 0,
+        "text": "ui_browse_properties_scheme_color",
+        "type": "color",
+        "value": "0.722 0.651 0.875"
+      },
+      "sky": {
+        "order": 1,
+        "text": "天空配色",
+        "type": "combo",
+        "value": "0",
+        "options": [
+          {
+            "label": "藤紫",
+            "value": "0"
+          },
+          {
+            "label": "云蓝",
+            "value": "1"
+          },
+          {
+            "label": "暮夜",
+            "value": "2"
+          }
+        ]
+      },
+      "scale": {
+        "order": 2,
+        "text": "主体大小",
+        "type": "slider",
+        "editable": true,
+        "value": 100,
+        "min": 60,
+        "max": 120,
+        "step": 1
+      },
+      "offset": {
+        "order": 3,
+        "text": "水平位置",
+        "type": "slider",
+        "editable": true,
+        "value": 0,
+        "min": -100,
+        "max": 100,
+        "step": 1
+      },
+      "parallax": {
+        "order": 4,
+        "text": "鼠标视差",
+        "type": "slider",
+        "editable": true,
+        "value": 100,
+        "min": 0,
+        "max": 200,
+        "step": 5
+      },
+      "motion": {
+        "order": 5,
+        "text": "动作幅度",
+        "type": "slider",
+        "editable": true,
+        "value": 100,
+        "min": 0,
+        "max": 180,
+        "step": 5
+      },
+      "clouds": {
+        "order": 6,
+        "text": "流云浓度",
+        "type": "slider",
+        "editable": true,
+        "value": 100,
+        "min": 0,
+        "max": 180,
+        "step": 5
+      },
+      "sparkles": {
+        "order": 7,
+        "text": "星星密度",
+        "type": "slider",
+        "editable": true,
+        "value": 100,
+        "min": 0,
+        "max": 180,
+        "step": 5
+      },
+      "glow": {
+        "order": 8,
+        "text": "月光亮度",
+        "type": "slider",
+        "editable": true,
+        "value": 100,
+        "min": 0,
+        "max": 180,
+        "step": 5
+      },
+      "trail": {
+        "order": 9,
+        "text": "星光拖尾",
+        "type": "slider",
+        "editable": true,
+        "value": 75,
+        "min": 0,
+        "max": 180,
+        "step": 5
+      },
+      "sleepy": {
+        "order": 10,
+        "text": "梦中的 Zzz",
+        "value": true,
+        "type": "bool"
+      },
+      "keys": {
+        "order": 11,
+        "text": "ASTRA 键帽",
+        "value": true,
+        "type": "bool"
+      },
+      "interact": {
+        "order": 12,
+        "text": "轻触互动",
+        "value": true,
+        "type": "bool"
+      },
+      "sound": {
+        "order": 13,
+        "text": "互动音效",
+        "type": "bool",
+        "value": false
+      },
+      "soundvolume": {
+        "order": 14,
+        "text": "音效音量 (%)",
+        "type": "slider",
+        "editable": true,
+        "value": 45,
+        "min": 0,
+        "max": 100,
+        "step": 1
+      },
+      "fps": {
+        "order": 15,
+        "text": "帧率上限",
+        "type": "combo",
+        "value": "60",
+        "options": [
+          {
+            "label": "跟随屏幕",
+            "value": "0"
+          },
+          {
+            "label": "60 帧",
+            "value": "60"
+          },
+          {
+            "label": "30 帧",
+            "value": "30"
+          }
+        ]
+      },
+      "showpanel": {
+        "order": 16,
+        "text": "展开调节面板",
+        "value": false,
+        "type": "bool"
+      }
+    }
+  }
+}

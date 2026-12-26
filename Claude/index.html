@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light">
+<title>Claude · 橘子汽水与来信</title>
+<link rel="stylesheet" href="assets/theme.css">
+</head>
+<body>
+<canvas id="scene" aria-label="Claude 娘在湖畔写信。摸摸头，点雏菊、手账、飞信、汽水、花篮和字母饼干。"></canvas>
+<button class="handle" id="handle" aria-controls="panel" aria-expanded="false" title="壁纸调节 (H)">
+  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"><path d="M3 7h4m5 0h9M3 17h10m5 0h3"/><circle cx="9.5" cy="7" r="2.5"/><circle cx="15.5" cy="17" r="2.5"/></svg>
+  壁纸调节
+</button>
+<aside id="panel" hidden aria-label="壁纸调节">
+  <header><svg width="34" height="34" viewBox="0 0 36 36" fill="#ffab55" stroke="#753e27" stroke-width="1.65"><ellipse cx="18" cy="9.4" rx="4.5" ry="7.4" transform="rotate(0 18 18)"/><ellipse cx="18" cy="9.4" rx="4.5" ry="7.4" transform="rotate(40 18 18)"/><ellipse cx="18" cy="9.4" rx="4.5" ry="7.4" transform="rotate(80 18 18)"/><ellipse cx="18" cy="9.4" rx="4.5" ry="7.4" transform="rotate(120 18 18)"/><ellipse cx="18" cy="9.4" rx="4.5" ry="7.4" transform="rotate(160 18 18)"/><ellipse cx="18" cy="9.4" rx="4.5" ry="7.4" transform="rotate(200 18 18)"/><ellipse cx="18" cy="9.4" rx="4.5" ry="7.4" transform="rotate(240 18 18)"/><ellipse cx="18" cy="9.4" rx="4.5" ry="7.4" transform="rotate(280 18 18)"/><ellipse cx="18" cy="9.4" rx="4.5" ry="7.4" transform="rotate(320 18 18)"/><circle cx="18" cy="18" r="5.2" fill="#ffe2a0"/></svg>
+    <h1>Claude <span>橘子汽水与来信</span></h1>
+    <button id="close" title="收起 (Esc)" aria-label="收起调节面板">×</button></header>
+  <section class="choices" id="sky" aria-label="天空配色"></section>
+  <section id="daylight" hidden>
+    <div class="day-row">
+      <span id="clock-label">本地时间</span><output id="day-hour" for="time-preview"></output>
+      <button id="live" type="button" hidden>回到现在</button>
+      <span id="hint">拖动预览一天</span>
+    </div>
+    <input id="time-preview" type="range" min="0" max="1439" step="1" aria-label="预览一天的湖景">
+  </section>
+  <section id="audio" aria-label="互动音效设置"></section>
+  <div id="sliders"></div>
+  <div id="switches"></div>
+  <section class="choices fps" id="fps" aria-label="帧率"></section>
+  <footer><span>点雏菊、飞信和橘子汽水<br>试试依次点亮 C L A U D E</span><button id="reset">恢复默认</button></footer>
+</aside>
+<script src="assets/sound.js"></script>
+<script src="assets/scene.js"></script>
+<script src="assets/app.js"></script>
+</body>
+</html>
